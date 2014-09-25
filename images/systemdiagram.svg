@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="320"
+   height="490"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.3.1 r9886"
+   sodipodi:docname="systemdiagram.svg"
+   inkscape:export-filename="/home/bernard/code.google/snowman-marketung (untracked)/systemdiagram.png"
+   inkscape:export-xdpi="69.979591"
+   inkscape:export-ydpi="69.979591">
+  <defs
+     id="defs4">
+    <linearGradient
+       id="linearGradient3839">
+      <stop
+         style="stop-color:#d9572b;stop-opacity:1;"
+         offset="0"
+         id="stop3841" />
+      <stop
+         style="stop-color:#2471f0;stop-opacity:1;"
+         offset="1"
+         id="stop3843" />
+    </linearGradient>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="337.15923"
+     inkscape:cy="242.33436"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     showborder="false"
+     inkscape:showpageshadow="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1023"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata7">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-562.36218)">
+    <rect
+       style="fill:#2471f0;fill-opacity:1;stroke:none"
+       id="rect2985"
+       width="320"
+       height="150"
+       x="0"
+       y="732.36218"
+       rx="0"
+       ry="0" />
+    <rect
+       ry="0"
+       rx="0"
+       y="562.36218"
+       x="0"
+       height="150"
+       width="320"
+       id="rect3755"
+       style="fill:#6eb71b;fill-opacity:1;stroke:none" />
+    <rect
+       style="fill:#5936b3;fill-opacity:1;stroke:none"
+       id="rect3757"
+       width="300"
+       height="40"
+       x="11.111687"
+       y="662.26068"
+       rx="0"
+       ry="0" />
+    <rect
+       ry="0"
+       rx="0"
+       y="902.36218"
+       x="0"
+       height="150"
+       width="320"
+       id="rect3759"
+       style="fill:#d9572b;fill-opacity:1;stroke:none" />
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="15.84375"
+       y="933.63519"
+       id="text3761"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3763"
+         x="15.84375"
+         y="933.63519"
+         style="font-size:28px;font-weight:bold;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans Bold">embedded system</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="380.82751"
+       y="302.82898"
+       id="text3765"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3767"
+         x="380.82751"
+         y="302.82898" /></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3769"
+       y="973.77625"
+       x="63.988281"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:16px;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans"
+         y="973.77625"
+         x="63.988281"
+         sodipodi:role="line"
+         id="tspan3775">* snowman-java-imager</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3783"
+       y="763.63568"
+       x="76.820312"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:28px;font-weight:bold;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans Bold"
+         y="763.63568"
+         x="76.820312"
+         id="tspan3785"
+         sodipodi:role="line">webserver</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="68.394531"
+       y="799.77625"
+       id="text3787"
+       sodipodi:linespacing="125%"><tspan
+         id="tspan3793"
+         sodipodi:role="line"
+         x="68.394531"
+         y="799.77625"
+         style="font-size:16px;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans">* snowman-php-server</tspan><tspan
+         sodipodi:role="line"
+         x="68.394531"
+         y="819.77625"
+         style="font-size:16px;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans"
+         id="tspan3799">* snowman-py-avconv</tspan><tspan
+         sodipodi:role="line"
+         x="68.394531"
+         y="839.77625"
+         style="font-size:16px;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans"
+         id="tspan3803">* snowman-py-ffmpeg</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="115.62109"
+       y="593.63568"
+       id="text3807"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3809"
+         x="115.62109"
+         y="593.63568"
+         style="font-size:28px;font-weight:bold;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans Bold">client</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3811"
+       y="685.89435"
+       x="53.439812"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         id="tspan3817"
+         style="font-size:16px;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans"
+         y="685.89435"
+         x="53.439812"
+         sodipodi:role="line">snowman-html5-canvasapi</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Sans"
+       x="83.568718"
+       y="631.77625"
+       id="text3819"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         x="83.568718"
+         y="631.77625"
+         style="font-size:16px;font-style:normal;font-weight:normal;fill:#ffffff;fill-opacity:1;-inkscape-font-specification:Sans"
+         id="tspan3825">snowman-html-app</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ff9300;fill-opacity:1;stroke:none;font-family:Sans"
+       x="-3.09375"
+       y="911.44586"
+       id="text3847"
+       sodipodi:linespacing="125%"><tspan
+         sodipodi:role="line"
+         id="tspan3849"
+         x="-3.09375"
+         y="911.44586"
+         style="font-size:64px;fill:#ff9300;fill-opacity:1">↑</tspan></text>
+    <text
+       sodipodi:linespacing="125%"
+       id="text3851"
+       y="739.71991"
+       x="-3.09375"
+       style="font-size:12px;font-style:normal;font-weight:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#ff9300;fill-opacity:1;stroke:none;font-family:Sans"
+       xml:space="preserve"><tspan
+         style="font-size:64px;fill:#ff9300;fill-opacity:1"
+         y="739.71991"
+         x="-3.09375"
+         id="tspan3853"
+         sodipodi:role="line">↕</tspan></text>
+  </g>
+</svg>
