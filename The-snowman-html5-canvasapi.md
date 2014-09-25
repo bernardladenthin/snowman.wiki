@@ -71,4 +71,4 @@ To block outdated images, the server send two additional HTTP header fields.
 | snowman-timeseconds | POSIX time (seconds)          | 1361041453    |
 | snowman-timemillis  | POSIX time (millisecond part) | 388           |
 
-TODO: Image of a network snapshot
+![Visualize receive outdated images](images/outdated-image-number.png)
