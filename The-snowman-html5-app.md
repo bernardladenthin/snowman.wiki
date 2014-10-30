@@ -26,7 +26,7 @@ Some libraries have their own licenses:
   * fastFrag.min.js: [unlicense](http://unlicense.org)
   * json2.min.js: Public Domain
   * require.js: [MIT License](http://www.opensource.org/licenses/mit-license.php)
-  * [snowmanHtml5Canvasapi snowman-html5-canvasapi]: [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
+  * [[snowman-html5-canvasapi|The-snowman-html5-canvasapi]]: [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
 # Thanks
   * Special thanks to **jsTree** [http://www.jstree.com/]
