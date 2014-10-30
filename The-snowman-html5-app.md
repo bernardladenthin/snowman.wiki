@@ -29,7 +29,7 @@ Some libraries have their own licenses:
   * [snowmanHtml5Canvasapi snowman-html5-canvasapi]: [Apache License 2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
 # Thanks
-  * Special thanks to *jsTree* [http://www.jstree.com/]
+  * Special thanks to **jsTree** [http://www.jstree.com/]
   * Ajaxload image from: [http://www.ajaxload.info/]
   * iPhone 5 Psd Vector Mockup [http://www.pixeden.com/psd-mock-up-templates/iphone-5-psd-vector-mockup]
   * Nicescroll [http://code.google.com/p/jquery-nicescroll/]
