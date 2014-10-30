@@ -1,12 +1,12 @@
 # Overview
-The snowman-html5-app is a cross-platform HTML5 application (user interface) to connect to the [snowmanPhpServer snowman-php-server]. It has many features and is easy to use. Try it yourself.
+The snowman-html5-app is a cross-platform HTML5 application (user interface) to connect to the [[snowman-php-server|The-snowman-php-server]]. It has many features and is easy to use. Try it yourself.
 
 # Features
 ![html5](http://www.w3.org/html/logo/badge/html5-badge-h-css3-semantics.png)
   * (nearly) no HTML, GUI completely constructed from JSON
-  * use the [[The snowman-php-server|The-snowman-php-server]]  Ajax API
+  * use the [[snowman-php-server|The-snowman-php-server]]  Ajax API
   * retrieving images across domains using JSONP
-  * use the [[The snowman-html5-canvasapi|The-snowman-html5-canvasapi]] 
+  * use the [[snowman-html5-canvasapi|The-snowman-html5-canvasapi]] 
   * cross-platform: works on nearly every modern browsers and mobile phones
 
 # License
