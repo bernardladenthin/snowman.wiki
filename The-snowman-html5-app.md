@@ -12,7 +12,7 @@ The snowman-html5-app is a cross-platform HTML5 application (user interface) to 
 # License
 ![gplv3](https://www.gnu.org/graphics/gplv3-127x51.png)
 
-Code license: (http://www.gnu.org/licenses/gpl-3.0.html GNU General Public License (GPL) Version 3]
+Code license: [GNU General Public License (GPL) Version 3](http://www.gnu.org/licenses/gpl-3.0.html)
 
 # Library licenses
 Some libraries have their own licenses:
