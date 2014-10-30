@@ -8,4 +8,4 @@ The snowman-php-server is a server software to provide an interface to store ima
 # License
 ![agplv3](http://www.gnu.org/graphics/agplv3-155x51.png)
 
-Code license: (http://www.gnu.org/licenses/agpl-3.0.html GNU Affero General Public License (GPL) Version 3]
+Code license: [GNU Affero General Public License (GPL) Version 3](http://www.gnu.org/licenses/agpl-3.0.html)
