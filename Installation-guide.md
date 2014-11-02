@@ -165,8 +165,8 @@ sudo make install
 ```
 Install webserver components:
 ```bash
-cp -R ~/snowman-master/snowman-php-server/ /var/www/html/
-cp -R ~/snowman-master/snowman-html5-app/ /var/www/html/
+sudo cp -R ~/snowman-master/snowman-php-server/ /var/www/html/
+sudo cp -R ~/snowman-master/snowman-html5-app/ /var/www/html/
 sudo chown -R www-data:www-data /var/www/html/
 ```
 add
