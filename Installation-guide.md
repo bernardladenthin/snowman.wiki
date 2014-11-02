@@ -214,7 +214,7 @@ sudo nano /var/snowman/conf.js
 ### Configure the webserver
 e.g. change the passwords.
 ```bash
-nano /var/www/html/snowman-php-server/config.js.php
+sudo nano /var/www/html/snowman-php-server/config.js.php
 ```
    * edit, add and delete users
    * choose a good admin passwort
