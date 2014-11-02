@@ -203,10 +203,13 @@ sudo mv /var/www/html/snowman-php-server/protected/denyall.htaccess /var/www/htm
 
 ## Configure snowman
 ### Configure the record script
-Copy the example from /binaries/snowman-java-imager/conf.js to /var/snowman/conf.js
+Copy the example configuration and change it on your own, e.g. change the password.
+
+Copy the example from / to 
 Modify the configuration, e.g. change the password.
 ```bash
-nano /var/snowman/conf.js
+sudo cp ~/snowman-master/binaries/snowman-java-imager/conf.js /var/snowman/
+sudo nano /var/snowman/conf.js
 ```
 ### Configure the webserver
 e.g. change the passwords.
