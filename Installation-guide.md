@@ -193,7 +193,7 @@ sudo chmod -R 775 /var/snowman/
 
 ## Patch rc.local
 ```bash
-patch -d /etc/ < ~/snowman-master/configurations/ubuntu14.04/rc.local.patch
+sudo bash -c "patch -d /etc/ < ~/snowman-master/configurations/ubuntu14.04/rc.local.patch"
 ```
 
 ## Protect the protected directory
