@@ -142,7 +142,7 @@ sudo crontab -l | { cat; echo "*/20 * * * * wget --quiet --spider --timeout=0 --
 Add the ServerName to the apache configuration.
 
 In example the same as the hostname:
-```
+```bash
 sudo bash -c "echo -e \"\nServerName $(hostname)\" >> /etc/apache2/apache2.conf"
 ```
 
@@ -186,9 +186,9 @@ sudo crontab -l | { cat; echo "* * * * * sync"; } | sudo crontab -
 
 ## Install and configure snoman-java-imager
 ```bash
-mkdir -p /var/snowman
-cp ~/snowman-master/binaries/snowman-java-imager/* /var/snowman/
-chmod -R 775 /var/snowman/
+sudo mkdir -p /var/snowman
+sudo cp ~/snowman-master/binaries/snowman-java-imager/* /var/snowman/
+sudo chmod -R 775 /var/snowman/
 ```
 
 ## Patch rc.local
