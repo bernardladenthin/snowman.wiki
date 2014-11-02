@@ -148,11 +148,11 @@ sudo bash -c "echo -e \"\nServerName $(hostname)\" >> /etc/apache2/apache2.conf"
 
 ## Configure the webserver
 ### Apache Core Features
-Enable the [http://httpd.apache.org/docs/current/en/mod/core.html Apache Core Features] and patch the files
+Enable the (Apache Core Features)[http://httpd.apache.org/docs/current/en/mod/core.html] and patch the files
    * `/etc/apache2/sites-available/default` and
    * `/etc/apache2/sites-available/default-ssl`.
 ```bash
-patch -d /etc/apache2/sites-available/ < ~/snowman-master/configurations/ubuntu14.04/sites-available.diff
+sudo patch -d /etc/apache2/sites-available/ < ~/snowman-master/configurations/ubuntu14.04/sites-available.diff
 sudo a2enmod rewrite
 sudo service apache2 restart
 ```
