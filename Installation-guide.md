@@ -139,11 +139,11 @@ sudo crontab -l | { cat; echo "*/20 * * * * wget --quiet --spider --timeout=0 --
 ```
 
 ## ServerName
-Add the ServerName to the file `/etc/apache2/apache2.conf`.
+Add the ServerName to the apache configuration.
 
 In example the same as the hostname:
-```bash
-echo -e "\nServerName $(hostname)" >> /etc/apache2/apache2.conf
+```
+sudo bash -c "echo -e \"\nServerName $(hostname)\" >> /etc/apache2/apache2.conf"
 ```
 
 ## Configure the webserver
