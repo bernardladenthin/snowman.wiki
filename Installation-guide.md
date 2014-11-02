@@ -101,15 +101,6 @@ sudo apt-get clean
 sudo apt-get autoremove
 ```
 
-## Download and unzip snowman
-Download the repository to your home directory and unpack it:
-```bash
-cd ~
-wget https://github.com/bernardladenthin/snowman/archive/master.zip
-unzip master.zip
-```
-Snowman is now in the folder ~/snowman-master/
-
 ## add GRUB_RECORDFAIL_TIMEOUT
 _If the system power off during a power outage, it could be possible that the bootloader waits for your input._
 
@@ -121,6 +112,15 @@ and then run
 ```bash
 sudo update-grub
 ```
+
+## Download and unzip snowman
+Download the repository to your home directory and unpack it:
+```bash
+cd ~
+wget https://github.com/bernardladenthin/snowman/archive/master.zip
+unzip master.zip
+```
+Snowman is now in the folder ~/snowman-master/
 
 ## setup x11vnc
 Set the password
