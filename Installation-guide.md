@@ -104,12 +104,8 @@ sudo apt-get autoremove
 ## add GRUB_RECORDFAIL_TIMEOUT
 _If the system power off during a power outage, it could be possible that the bootloader waits for your input._
 
-Add the GRUB_RECORDFAIL_TIMEOUT to the file `/etc/default/grub`.
 ```bash
-sudo echo -e "\nGRUB_RECORDFAIL_TIMEOUT=0" >> /etc/default/grub
-```
-and then run
-```bash
+sudo bash -c "echo -e \"\nGRUB_RECORDFAIL_TIMEOUT=0\" >> /etc/default/grub"
 sudo update-grub
 ```
 
