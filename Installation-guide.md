@@ -106,7 +106,7 @@ _If the system power off during a power outage, it could be possible that the bo
 
 Add the GRUB_RECORDFAIL_TIMEOUT to the file `/etc/default/grub`.
 ```bash
-echo -e "\nGRUB_RECORDFAIL_TIMEOUT=0" >> /etc/default/grub
+sudo echo -e "\nGRUB_RECORDFAIL_TIMEOUT=0" >> /etc/default/grub
 ```
 and then run
 ```bash
