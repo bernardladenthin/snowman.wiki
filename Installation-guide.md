@@ -63,6 +63,7 @@ Press the Ubuntu button, search for "Brightness & Lock" and open it.
   * Turn "Lock" to "off".
   * Uncheck "Require my password when waiking from suspend".
 Close the window.
+
 ### Appearance
 Press the Ubuntu button, search for "Appearance" and open it.
 Optional:
