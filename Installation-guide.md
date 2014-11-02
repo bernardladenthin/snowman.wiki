@@ -198,7 +198,7 @@ sudo bash -c "patch -d /etc/ < ~/snowman-master/configurations/ubuntu14.04/rc.lo
 
 ## Protect the protected directory
 ```bash
-mv /var/www/html/snowman-php-server/protected/denyall.htaccess /var/www/html/snowman-php-server/protected/.htaccess
+sudo mv /var/www/html/snowman-php-server/protected/denyall.htaccess /var/www/html/snowman-php-server/protected/.htaccess
 ```
 
 ## Configure snowman
