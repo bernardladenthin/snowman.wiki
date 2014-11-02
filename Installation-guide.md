@@ -102,7 +102,7 @@ sudo apt-get autoremove
 ```
 
 ## Download and unzip snowman
-Download the repository:
+Download the repository to your home directory and unpack it:
 ```bash
 cd ~
 wget https://github.com/bernardladenthin/snowman/archive/master.zip
