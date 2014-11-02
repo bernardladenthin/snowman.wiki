@@ -31,7 +31,7 @@ If you install Ubuntu from a USB Flash drive:
 
 # Install Ubuntu (14.04 LTS) and snowman on a computer
 ## Get Ubuntu
-Download Ubuntu from http://www.ubuntu.com/download/desktop/thank-you?country=DE&version=14.04&architecture=amd64 and copy the image to your favorite USB flash drive. Snowman requires 64-bit computing.
+Download Ubuntu from the [ubuntu website](http://www.ubuntu.com/download/desktop/thank-you?country=DE&version=14.04&architecture=amd64) and copy the image to your favorite USB flash drive. Snowman requires 64-bit computing.
 
 ## Start the computer
 Start the system and choose your favorite language (english is recommended).
@@ -130,7 +130,7 @@ sudo cp ~/snowman-master/configurations/ubuntu14.04/x11vnc.conf /etc/init/
 ```
 
 ## DNS Host
-I recommend the service https://www.dtdns.com/
+I recommend the service [dtdns.com](https://www.dtdns.com/)
 
 ```bash
 read -p "Type the client name for dtdns: " client
@@ -148,7 +148,7 @@ sudo bash -c "echo -e \"\nServerName $(hostname)\" >> /etc/apache2/apache2.conf"
 
 ## Configure the webserver
 ### Apache Core Features
-Enable the (Apache Core Features)[http://httpd.apache.org/docs/current/en/mod/core.html] and patch the files
+Enable the [Apache Core Features](http://httpd.apache.org/docs/current/en/mod/core.html) and patch the files
    * `/etc/apache2/sites-available/default` and
    * `/etc/apache2/sites-available/default-ssl`.
 ```bash
