@@ -87,7 +87,7 @@ sudo apt-get install aptitude curl screen streamer libav-tools dconf-editor tmux
 
 ## Remove unused software
 ```bash
-sudo apt-get remove --purge libreoffice*
+sudo apt-get remove --purge libreoffice* thunderbird*
 ```
 
 ## Update all installed software
