@@ -2,6 +2,8 @@ This document is a guide for installing snowman from the web to a single compute
 # Introduction
 To install snowman it is recommended to use a stand alone computer especially for snowman.
 
+![example zotac snowman hardware](images/snowmanZotac.png)
+
 # Set up the Computer (enable Automatic boot)
 ## Zotac ID14
   * Press DEL to enter the BIOS
