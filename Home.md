@@ -2,7 +2,7 @@ Welcome to the snowman wiki!
 
 #snowman modules
 
-![system diagram](images/systemdiagram.png)
+![system diagram](wiki/images/systemdiagram.png)
 
    * [[snowman-html5-app|The-snowman-html5-app]]
      HTML5 application to connect to the [[snowman-php-server|The-snowman-php-server]]
