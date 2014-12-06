@@ -227,8 +227,8 @@ sudo nano /var/www/html/snowman-php-server/config.js.php
 ### Download and install linux-dash
 ```bash
 cd /var/www/html/
-wget https://github.com/afaqurk/linux-dash/archive/master.zip
-unzip master.zip
-rm master.zip
-chown -R www-data:www-data linux-dash-master
+sudo wget https://github.com/afaqurk/linux-dash/archive/master.zip
+sudo unzip master.zip
+sudo rm master.zip
+sudo chown -R www-data:www-data linux-dash-master
 ```
