@@ -228,6 +228,7 @@ sudo nano /var/www/html/snowman-php-server/config.js.php
 ```bash
 cd /var/www/html/
 sudo wget https://github.com/afaqurk/linux-dash/archive/master.zip
+#rm -rf linux-dash-master
 sudo unzip master.zip
 sudo rm master.zip
 sudo chown -R www-data:www-data linux-dash-master
