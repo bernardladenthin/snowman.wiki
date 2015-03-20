@@ -14,11 +14,11 @@ The snowman-html5-canvasapi is a fast and efficient api for the snowman-php-serv
 ## Include the api
 Include the api in your html page:
 ```javascript
-<script type="text/javascript" src="./snowman-html5-canvasapi-1.0.0.js"></script>
+<script type="text/javascript" src="./snowman-html5-canvasapi-1.0.1.js"></script>
 ```
 May you wish to include a minified file to reduce traffic:
 ```javascript
-<script type="text/javascript" src="./snowman-html5-canvasapi-1.0.0.min.js"></script>
+<script type="text/javascript" src="./snowman-html5-canvasapi-1.0.1.min.js"></script>
 ```
 ## Use the API
 1. Create a canvas element for the image in you HTML document. 
