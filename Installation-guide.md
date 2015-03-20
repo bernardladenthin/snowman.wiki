@@ -233,3 +233,14 @@ sudo unzip master.zip
 sudo rm master.zip
 sudo chown -R www-data:www-data linux-dash-master
 ```
+## Update snowman-html5-app
+```bash
+cd ~
+rm -rf snowman-master
+rm -f master.zip
+wget https://github.com/bernardladenthin/snowman/archive/master.zip
+unzip master.zip
+rm -rf /var/www/html/snowman-html5-app/
+sudo cp -R ~/snowman-master/snowman-html5-app/ /var/www/html/
+sudo chown -R www-data:www-data /var/www/html/
+```
