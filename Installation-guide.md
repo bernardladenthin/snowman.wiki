@@ -171,9 +171,14 @@ sudo cp -R ~/snowman-master/snowman-php-server/ /var/www/html/
 sudo cp -R ~/snowman-master/snowman-html5-app/ /var/www/html/
 sudo chown -R www-data:www-data /var/www/html/
 ```
-add
+add a cron job to create an archive
 ```bash
 sudo crontab -l | { cat; echo "*/5 * * * * wget --quiet --spider --timeout=0 --tries=1 \"localhost/snowman-php-server/createarchive.php\""; } | sudo crontab -
+```
+
+add a cron job to clean the archive directory 4 times a day
+```bash
+sudo crontab -l | { cat; echo "* */6 * * * wget --quiet --spider --timeout=0 --tries=1 \"localhost/snowman-php-server/purgearchive.php\""; } | sudo crontab -
 ```
 
 ## safety measures
