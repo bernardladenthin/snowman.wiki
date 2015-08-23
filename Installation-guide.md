@@ -104,10 +104,18 @@ sudo apt-get autoremove
 ```
 
 ## add GRUB_RECORDFAIL_TIMEOUT
-_If the system power off during a power outage, it could be possible that the bootloader waits for your input._
+Headless: _If the system power off during a power outage, it could be possible that the bootloader waits for your input._
 
 ```bash
 sudo bash -c "echo -e \"\nGRUB_RECORDFAIL_TIMEOUT=0\" >> /etc/default/grub"
+sudo update-grub
+```
+
+## add GRUB_RECORDFAIL_TIMEOUT
+Headless: Don't ask when fs needs checking
+
+```bash
+sudo bash -c "echo -e \"\nFSCKFIX=yes\" >> /etc/default/rcS"
 sudo update-grub
 ```
 
