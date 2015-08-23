@@ -111,7 +111,7 @@ sudo bash -c "echo -e \"\nGRUB_RECORDFAIL_TIMEOUT=0\" >> /etc/default/grub"
 sudo update-grub
 ```
 
-## add GRUB_RECORDFAIL_TIMEOUT
+## fscheck
 Headless: Don't ask when fs needs checking
 
 ```bash
