@@ -84,7 +84,7 @@ Press "Close" to close the window.
 
 ### Install addintional software
 ```bash
-sudo apt-get install aptitude curl screen streamer libav-tools dconf-editor tmux htop openssh-server vim autoconf openjdk-7-jre-headless unity-tweak-tool apache2 php5-gd libapache2-mod-php5 libapache2-mod-xsendfile apache2-utils libav-tools x264 libx264-142 libx264-dev libavcodec-extra-54 x11vnc php5-json
+sudo apt install aptitude curl screen streamer libav-tools dconf-editor tmux htop openssh-server vim autoconf openjdk-9-jre-headless unity-tweak-tool apache2 libapache2-mod-xsendfile apache2-utils libav-tools x264 libx264-148 libx264-dev libavcodec-extra x11vnc php-json php-gd libapache2-mod-php
 ```
 
 ## Remove unused software
